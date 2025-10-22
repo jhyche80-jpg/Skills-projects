@@ -59,11 +59,14 @@ Users should be able to:
 
 ### Main Page
  - I descided to use both bootstrap and HTML to make this page pop out with little to no support from its css page 
- - I Made a header and then also made the links to other pages that I have already made. 
+ - I Made a header and then also made the links to other pages that I have already made however they will be empty at first. 
  - I added my pourpose and about this page  This wil be great practice. 
 
 ### Counter 
-_ I started off making two buttons 
+_ I started off making two buttons one that says "click Me!" and the other says "reset Button" 
+-  I edited the background and then also made the back button to the main page. 
+- I then went into java script and made a code adds one every time the click me button is clicked
+- I did the same for the reset button but this time it will set the count to 0. 
 ### Built with
 
 - Semantic HTML5 markup
@@ -76,6 +79,10 @@ _ I started off making two buttons
 
 
 ### What I learned
+#### Main   
+#### Counter 
+I learned how to make a counter and code it to remember hsitory. The remember part wass actually had as I forgot how that works and had to search it up.
+
 
 ### Continued development
 
