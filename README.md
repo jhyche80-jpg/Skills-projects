@@ -53,8 +53,6 @@ Users should be able to:
 
 ### Links
 
-- 
-
 ## My process
 
 ### Main Page
@@ -79,9 +77,13 @@ _ I started off making two buttons one that says "click Me!" and the other says 
 
 
 ### What I learned
+
 #### Main   
+
+I added a introduction page adorn with gifs and an about me message. 
+
 #### Counter 
-I learned how to make a counter and code it to remember hsitory. The remember part wass actually had as I forgot how that works and had to search it up.
+I learned how to make a counter and code it to remember hsitory. The remember part wass actually had as I forgot how that works and had to search it up. I also thought it was fun to make messages with clicks 
 
 
 ### Continued development
@@ -95,14 +97,5 @@ I learned how to make a counter and code it to remember hsitory. The remember pa
 
 ## Author
 
-- Website - [Add your name here](https://www.your-site.com)
-- Frontend Mentor - [@yourusername](https://www.frontendmentor.io/profile/yourusername)
-- gitHub - [@yourusername](https://www.twitter.com/yourusername)
-
-**Note: Delete this note and add/remove/edit lines above based on what links you'd like to share.**
-
-## Acknowledgments
-
-This is where you can give a hat tip to anyone who helped you out on this project. Perhaps you worked in a team or got some inspiration from someone else's solution. This is the perfect place to give them some credit.
-
-**Note: Delete this note and edit this section's content as necessary. If you completed this challenge by yourself, feel free to delete this section entirely.**
+- Javon Hyche 
+- GitHub - Jhyche80-jpg 
